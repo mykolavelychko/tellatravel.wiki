@@ -2,3 +2,7 @@
 [[Functional \ Visual specifications]]  
 - [[1. Components]]    
   - [[1.1. Article title]]
+  - [[1.2. Day title]]  
+  - [[1.3. Plain text]]  
+  - [[1.4. Quote]] 
+  - [[1.5. Map components]]  
