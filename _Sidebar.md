@@ -6,3 +6,4 @@
   - [[1.3. Plain text]]  
   - [[1.4. Quote]] 
   - [[1.5. Map components]]  
+  - [[1.6. Image]]
