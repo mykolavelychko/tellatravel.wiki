@@ -2,7 +2,7 @@
 [[Functional \ Visual specifications]]  
 - [[1. Components]]    
   - [[1.1. Container]]  
-  - [[1.2. Article title]]
+  - [[1.2. Story title]]
   - [[1.3. Day title]]  
   - [[1.4. Plain text]]  
   - [[1.5. Quote]] 
