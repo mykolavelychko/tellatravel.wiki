@@ -9,4 +9,5 @@
   - [[1.6. Map with points]]  
   - [[1.7. Map route]]  
   - [[1.8. Image]]    
-  - [[1.9. Icon]]    
+  - [[1.9. Icon]] 
+  - [[1.10. Video]]       
