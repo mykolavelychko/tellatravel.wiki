@@ -3,8 +3,9 @@
   - by Email     
   - by Facebook      
 1. Profile 
-  - Profile page  
-  - User settings (userpic, name, short description)
+  - profile page  
+  - user settings (userpic, name, short description)   
+  - connect with Facebook  
 
 #### Main screen
 1. Story list  
@@ -24,7 +25,12 @@
   - from Facebook
   - select all (in folder/album)
 1. Edit  
+  - delete component  
+  - add component  
+  - move component  
 1. Share  
+  - Facebook  
+  - Tellatravel site  
 
 #### Story components
 1. Story Title  
