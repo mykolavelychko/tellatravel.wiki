@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]     
 [[Minimum viable product]]  
 [[Functional \ Visual specifications]]  
 - [[1. Components]]    
