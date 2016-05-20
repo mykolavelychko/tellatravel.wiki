@@ -3,7 +3,8 @@
   - by Email     
   - by Facebook      
 1. Profile 
-  - Profile page
+  - Profile page  
+  - User settings (userpic, name, short description)
 
 #### Main screen
 1. Story list  
@@ -12,10 +13,29 @@
   - by likes  
 1. Search 
   - by tag  
+1. App settings (?)
+  - about
+  - clear cache 
 
 #### Story
 1. Create  
 1. Upload content  
+  - from local storage  
+  - from Facebook
+  - select all (in folder/album)
 1. Edit  
 1. Share  
+
+#### Story components
+1. Story Title  
+1. Day Title  
+1. Plain text  
+1. Quote  
+1. Map point
+1. Map with points
+1. Map route
+1. Image
+1. Icon
+
+#### Analitics
 
