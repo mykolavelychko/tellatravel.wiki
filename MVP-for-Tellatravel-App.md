@@ -28,6 +28,9 @@
   - delete component  
   - add component  
   - move component  
+1. Publish/Unpublish  
+1. Delete
+1. Like
 1. Share  
   - Facebook  
   - Tellatravel site  
@@ -44,4 +47,5 @@
 1. Icon
 
 #### Analitics
+1. All possible data 
 
