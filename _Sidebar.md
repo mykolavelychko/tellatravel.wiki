@@ -1,5 +1,5 @@
 [[Home]]     
-[[Minimum viable product for Tellatravel App]]  
+[[MVP for Tellatravel App]]  
 [[Functional \ Visual specifications]]  
 - [[1. Components]]    
   - [[1.1. Container]]  
