@@ -8,10 +8,8 @@
   - connect with Facebook  
 
 #### Main screen
-1. Story list  
-1. Sorting  
-  - by date  
-  - by likes  
+1. Story list    
+  - by date create  
 1. Search 
   - by tag  
 1. App settings (?)
