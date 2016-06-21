@@ -14,4 +14,4 @@
   - [[1.10. Icon]] 
   - [[1.11. Video]]    
   - [[1.12. Tags]]
-- [[2. Sign up / Sign in]]
+- [[2. Sign up \ Sign in]]
