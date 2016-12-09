@@ -1,7 +1,9 @@
 [[Home]]     
-[[MVP for Tellatravel App]]
-[[Development]]
-- [[1. Web]]  
+[[MVP for Tellatravel App]]    
+[[Technical Documentation]]
+- [[1. Web]]     
+  - [[1.1. Running Locally]]
+       
 [[Functional \ Visual specifications]]  
 - [[1. Components]]    
   - [[1.1. Container]]  
