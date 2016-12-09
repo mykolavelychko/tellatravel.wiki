@@ -1,5 +1,7 @@
 [[Home]]     
-[[MVP for Tellatravel App]]    
+   
+[[MVP for Tellatravel App]]  
+     
 [[Technical Documentation]]
 - [[1. Web]]     
   - [[1.1. Running Locally]]
